@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌈 Trolls Memory Game 🌈</title>
+    <link rel="stylesheet" href="jogo.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌈 Trolls Memory Game 🌈</h1>
+
+    <div class="painel">
+
+        <div class="card-info">
+            ⏱️ Tempo:
+            <span id="timer">00:00</span>
+        </div>
+
+        <div class="card-info">
+            🎯 Tentativas:
+            <span id="attempts">0</span>
+        </div>
+
+        <div class="card-info">
+            ⭐ Pares:
+            <span id="matches">0</span>/8
+        </div>
+
+    </div>
+
+    <!-- Tabuleiro -->
+    <div class="game-board" id="gameBoard">
+
+        <div class="card"><img src="../IMG/foto1.jpeg" alt="Foto 1"></div>
+        <div class="card"><img src="../IMG/foto2.jpeg" alt="Foto 2"></div>
+        <div class="card"><img src="../IMG/foto3.jpeg" alt="Foto 3"></div>
+        <div class="card"><img src="../IMG/foto4.jpeg" alt="Foto 4"></div>
+
+        <div class="card"><img src="../IMG/foto5.jpeg" alt="Foto 5"></div>
+        <div class="card"><img src="../IMG/foto6.jpeg" alt="Foto 6"></div>
+        <div class="card"><img src="../IMG/foto7.jpeg" alt="Foto 7"></div>
+        <div class="card"><img src="../IMG/foto8.jpg" alt="Foto 8"></div>
+
+        <div class="card"><img src="../IMG/foto1.jpeg" alt="Foto 1"></div>
+        <div class="card"><img src="../IMG/foto2.jpeg" alt="Foto 2"></div>
+        <div class="card"><img src="../IMG/foto3.jpeg" alt="Foto 3"></div>
+        <div class="card"><img src="../IMG/foto4.jpeg" alt="Foto 4"></div>
+
+        <div class="card"><img src="../IMG/foto5.jpeg" alt="Foto 5"></div>
+        <div class="card"><img src="../IMG/foto6.jpeg" alt="Foto 6"></div>
+        <div class="card"><img src="../IMG/foto7.jpeg" alt="Foto 7"></div>
+        <div class="card"><img src="../IMG/foto8.jpg" alt="Foto 8"></div>
+
+    </div>
+
+    <button class="restart" onclick="restartGame()">
+        🔄 Reiniciar Jogo
+    </button>
+
+</div>
+
+
+<!-- Tela de vitória -->
+<div id="victoryScreen" class="victory-screen">
+
+    <div class="victory-box">
+
+        <h2>🎉 Parabéns! 🎉</h2>
+
+        <p>Você encontrou todos os pares!</p>
+
+        <p id="finalTime"></p>
+
+        <button class="restart" onclick="restartGame()">
+            Jogar Novamente
+        </button>
+
+    </div>
+
+</div>
+
+<script src="jogo.js"></script>
+
+<audio id="musica" controls>
+    <source src="../musica-trolls.mp3/musica-trolls.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+
+
+
+.login-form{
+    align-items: center;
+display:flex ;
+flex-direction: column ;
+height: 100vh;
+background-color: transparent;
+justify-content: center;
+}
+
+.login__header{
+    align-items: center;
+display: flex;
+flex-direction: column;
+justify-content: center;
+margin-bottom: 50px;
+}
+
+.login__header img {
+width: 250px ;
+}
+
+.login__header h1 {
+color: rgb(69, 10, 52);
+font-size: 1.5em ;
+@import url: ('https://fonts.googleapis.com/css2?family=Cherry+Swash:wght@400;700&family=Ruslan+Display&display=swap');
+}
+
+.login__input {
+   border:2px solid #06003a ;
+   border-radius: 8px;
+   color: rgb(195, 0, 255);
+   margin-bottom:15px ;
+   max-width: 300px;
+   outline: none;
+   padding: 15px;
+   width:100% ;
+}
+
+.login__button{
+background-color: rgb(161, 171, 255);
+padding:15px ;
+border-radius:8px ;
+color: rgb(254, 25, 250);
+cursor: pointer;
+font-size: 1em;
+max-width: 300px;
+padding: 15px;
+width: 100%;
+}
+
+.login__button:disabled{
+background-color: rgba(0, 144, 228, 0.705);
+color: rgb(255, 103, 235);
+cursor: auto;
+}
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #f7c8ff,
+        #dcb8ff,
+        #05194d,
+        #ffd6f5
+    );
+    overflow: hidden;
+    position: relative;
+}
+
+/* Estrelinhas */
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        radial-gradient(circle, rgb(177, 189, 253) 2px, transparent 3px),
+        radial-gradient(circle, rgb(235, 47, 160) 1px, transparent 2px),
+        radial-gradient(circle, #f793bb 2px, transparent 3px);
+
+    background-size:
+        180px 180px,
+        120px 120px,
+        250px 250px;
+
+    animation: piscar 2.0s infinite alternate;
+
+    pointer-events: none;
+}
+
+/* Brilho central */
+body::after{
+    content: "";
+    position: fixed;
+
+    width: 700px;
+    height: 700px;
+
+    background: rgba(170, 0, 255, 0.023);
+
+    border-radius: 50%;
+
+    filter: blur(120px);
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    pointer-events: none;
+}
+
+@keyframes piscar{
+    0%{
+        opacity: .3;
+    }
+
+    50%{
+        opacity: 1;
+    }
+
+    100%{
+        opacity: .4;
+    }
+}
+
+.estrela{
+    position: fixed;
+    color: white;
+    font-size: 40px;
+    z-index:999; /* força aparecer na frente */
+
+filter: drop-shadow(0 0 10px #fff)
+    drop-shadow(0 0 20px #ff7de9);
+    
+    animation: cintilar 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes cintilar{
+    0%{
+        opacity: 0.2;
+        transform: scale(0.8) rotate(0deg);
+        text-shadow: 0 0 5px white;
+    }
+
+    100%{
+        opacity: 1;
+        transform: scale(1.4) rotate(15deg);
+        text-shadow:
+            0 0 10px white,
+            0 0 20px white,
+            0 0 40px #ff9df5;
+    }
+}
+
+.estrela1 {
+    top: 10%;
+    left: 15%;
+}
+
+.estrela2 {
+    top: 20%;
+    right: 10%;
+}
+
+.estrela3 {
+    bottom: 20%;
+    left: 8%;
+}
+
+.estrela4 {
+    bottom: 15%;
+    right: 20%;
+}
+
+.estrela5 {
+    top: 60%;
+    left: 85%;
+}
+
+.estrela6 {
+    top: 75%;
+    left: 30%;
+}
